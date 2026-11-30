@@ -5,25 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kernow Surf School</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="styles/style.css"></head>
+    <link rel="stylesheet" href="styles/style.css">
+    <script src=script.js defer></script>
+</head>
 <body>
     <a href="index.html">back to main</a>
     <h1>Kernow Surf School - The Best Surfing in Cornwall</h1>
 
-    <form>
-        <input type="text" placeholder="Enter your full name"><br>
+    <form id="form">
+        <input type="text" placeholder="Enter your full name" id="name"><br>
 
-        <input type="number" placeholder="0"><br>
+        <input type="number" placeholder="Number of people" id="people"><br>
 
-        <select>
+        <select id="packages">
             <option value="">Choose an option</option>
             <option value="1">Group package</option>
             <option value="2">Private package</option>
             <option value="3">Family package</option>
         </select><br>
         <textarea rows="10" cols="50" placeholder="Booking sumary"></textarea><br>
-        <textarea rows="10" cols="50" placeholder="No error reported"></textarea><br>
-        <button type="reset">Reset</button><br>
+        <textarea rows="10" cols="50" placeholder="No error reported" id="errorBox"></textarea><br>
+        <button type="reset" id="resetButton">Reset</button><br>
         <button type="submit">Book</button>
     </form>    
 </body>
