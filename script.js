@@ -49,20 +49,37 @@ function validateForm(event) {
 /* Calculate the price per person */
 function calculatePrice(form) {
     let message;
-    switch (packages.value.trim()) {
-        case "1":
-            message = "£35 per person!";
-            break;
-        case "2":
-            message = "£65 per person!";
-            break;
-        case "3":
-            message = "£30 per person!";
-            break;
-        default:
-            message = "Enter a value!";
+    if (people.value.trim() < 5) {
+        switch (packages.value.trim()) {
+            case "1":
+                message = "£35 per person!";
+                break;
+            case "2":
+                message = "£65 per person!";
+                break;
+            case "3":
+                message = "£30 per person!";
+                break;
+            default:
+                message = "Enter a value!";
+        }
+        summaryBox.value = message;
+    } else {
+        switch (packages.value.trim()) {
+            case "1":
+                message = "£32.5 per person!";
+                break;
+            case "2":
+                message = "£59.5 per person!";
+                break;
+            case "3":
+                message = "£27 per person!";
+                break;
+            default:
+                message = "Enter a value!";
+        }
+        summaryBox.value = message;        
     }
-    summaryBox.value = message;
 }
 
 /* Clear the boxes */
