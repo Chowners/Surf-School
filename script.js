@@ -28,11 +28,13 @@ function validateForm(event) {
         errorBox.textContent += "\nPrivate package cannot have more than two people!";
         event.preventDefault();
     }
+    errorBox.style.border = "2px red solid";
 }
 
 /* Clear the boxes */
 function boxClearer(event) {
-    errorBox.textContent = ""; 
+    errorBox.textContent = "";
+    errorBox.style.border = "";
 }
 
 /* Run the validateForm every time the form is submitted */
